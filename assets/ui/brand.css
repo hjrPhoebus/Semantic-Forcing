@@ -1,0 +1,4 @@
+.hero h1>span{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.hero-mark{display:block;width:.88em;height:.88em;flex-shrink:0}
+.brand>img{width:34px;height:34px;flex-shrink:0}
+@media(max-width:700px){.brand>img{width:29px;height:29px}.hero h1>span{gap:8px}}

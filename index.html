@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Semantic Forcing — Streaming Interactive Video Generation</title>
+<meta name="description" content="Semantic Forcing couples online autoregressive semantic planning with streaming video rendering for coherent interactive narratives.">
+<link rel="icon" href="assets/ui/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/ui/brand.css"><link rel="stylesheet" href="assets/ui/live/style.css"><script src="data.js" defer></script><script src="script.js" defer></script><script src="assets/ui/live/data.js" defer></script><script src="assets/ui/live/player.js" defer></script>
+<link rel="stylesheet" href="assets/ui/paradigm/style.css"><script src="assets/ui/paradigm/animation.js" defer></script>
+<link rel="stylesheet" href="assets/ui/open-ended/style.css"><script src="assets/ui/open-ended/config.js" defer></script><script src="assets/ui/open-ended/player.js" defer></script>
+<link rel="stylesheet" href="assets/ui/motivation/style.css"><script src="assets/ui/motivation/player.js" defer></script>
+<link rel="stylesheet" href="assets/ui/rerendering/style.css"><script src="assets/ui/rerendering/data.js" defer></script><script src="assets/ui/rerendering/player.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<aside class="sidebar">
+<a class="brand" href="#top"><img src="assets/ui/mark.svg" alt="" width="40" height="40"><span>Semantic<br> Forcing</span></a>
+<p class="sidebar-caption">Streaming interactive<br>video generation</p>
+<nav aria-label="Sections"><a href="#flexible"><span>01</span> Live Interaction</a><a href="#motivation"><span>02</span> Motivation</a><a href="#interactive"><span>03</span> Interactive Showcases</a><a href="#compare"><span>04</span> Qualitative Comparisons</a><a href="#open-ended"><span>05</span> Variable-Duration Comparisons</a><a href="#rerendering"><span>06</span> Video Re-Rendering</a><a href="#method"><span>07</span> Method Overview</a></nav>
+<p class="sidebar-footer">Semantic Forcing · Project Page</p>
+</aside>
+<main id="main" class="content">
+<header id="top" class="hero">
+
+<h1><span><img class="hero-mark" src="assets/ui/mark.svg" width="56" height="56" alt="">Semantic Forcing</span><br><small class="paper-subtitle">Unfolding Semantic Evolution for Streaming Interactive Video Generation</small></h1>
+<div class="project-authors" aria-label="Authors and affiliations">
+<div class="author-row">
+<span>Xu He<sup>†</sup></span><span>Runqi Wang<sup>†</sup></span><span>Hejia Chen</span><span>Jiaming Zhang</span><span>Haoxian Zhang<sup>‡</sup></span><span>Songlin Tang</span>
+</div>
+<div class="author-row">
+<span>Changyuan Zheng</span><span>Yifan Xu</span><span>Minghong Cai</span><span>Liyang Chen</span><span>Yiran Qiao</span><span>Pengfei Wan</span><span>Zhiyong Wu<sup>✉</sup></span>
+</div>
+<div class="affiliations"><span>THU</span><span>KlingAI Research</span><span>NJU</span><span>CUHK</span><span>ICT, CAS</span></div>
+<p class="author-notes"><span>† Equal contribution</span><span>‡ Project lead</span><span>✉ Corresponding author</span></p>
+</div>
+<!-- TODO: Replace the three placeholder href values with the actual resource URLs. -->
+<div class="resource-links" role="group" aria-label="Project resources">
+<a class="resource-button" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z M14 2v6h6 M8 12h8 M8 16h8"/></svg><span>arXiv</span></a>
+<a class="resource-button" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20"/></svg><span>Code</span></a>
+<a class="resource-button" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>Dataset</span></a>
+</div>
+<p class="summary-detail"><span class="tech-phrase tech-planning">Online semantic planning</span> <span class="tech-connector">meets</span> <span class="tech-phrase tech-rendering">real-time diffusion rendering</span></p>
+
+
+</header>
+<section id="flexible" aria-labelledby="flexible-title">
+<div class="section-heading"><div><h2 id="flexible-title">Live Streaming Interaction</h2></div></div>
+<p class="flex-intro">Generate a continuous video stream and guide its evolution with new text instructions at any time.<br>Goal-directed actions settle naturally after completion, while ongoing activities sustain smooth progression.</p>
+<div id="flexible-player" class="flex-grid"></div>
+</section>
+<section id="motivation" aria-labelledby="motivation-title">
+<div class="section-heading"><div><h2 id="motivation-title">Motivation &amp; Paradigm</h2></div></div>
+<p class="section-intro">Semantic Forcing plans high-level semantic evolution online alongside streaming rendering, achieving coherent cross-event transitions and within-event progression.</p>
+<div class="section-reserved motivation-reserved">
+<div class="paradigm-stage"><div class="paradigm" id="paradigm-animation">
+<div class="paradigm-panels">
+<div class="paradigm-panel paradigm-prior"><h3>Prior: Streaming DiT</h3><svg class="paradigm-diagram" viewBox="0 0 490 140" role="img" aria-labelledby="prior-diagram-title"><title id="prior-diagram-title">Prior streaming DiT: successive video chunks in one stream.</title><g class="paradigm-node render"><rect x="10" y="52" width="75" height="36" rx="11"/><text x="47.5" y="76" text-anchor="middle">DiT</text></g><path class="paradigm-edge" d="M85 70 H107"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M87 67 L90 70 L87 73"/></g><g class="paradigm-token video"><circle cx="123" cy="70" r="16"/><text x="123" y="76" text-anchor="middle">V<tspan dy="3" font-size="10">1</tspan></text></g><path class="paradigm-edge" d="M139 70 H161"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M141 67 L144 70 L141 73"/></g><g class="paradigm-node render"><rect x="161" y="52" width="75" height="36" rx="11"/><text x="198.5" y="76" text-anchor="middle">DiT</text></g><path class="paradigm-edge" d="M236 70 H258"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M238 67 L241 70 L238 73"/></g><g class="paradigm-token video"><circle cx="274" cy="70" r="16"/><text x="274" y="76" text-anchor="middle">V<tspan dy="3" font-size="10">2</tspan></text></g><path class="paradigm-edge" d="M290 70 H312"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M292 67 L295 70 L292 73"/></g><g class="paradigm-node render"><rect x="312" y="52" width="75" height="36" rx="11"/><text x="349.5" y="76" text-anchor="middle">DiT</text></g><path class="paradigm-edge" d="M387 70 H409"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M389 67 L392 70 L389 73"/></g><g class="paradigm-token video"><circle cx="425" cy="70" r="16"/><text x="425" y="76" text-anchor="middle">V<tspan dy="3" font-size="10">3</tspan></text></g><path class="paradigm-edge" d="M441 70 H463"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M443 67 L446 70 L443 73"/></g><text class="paradigm-ellipsis" x="469" y="76">…</text></svg></div>
+<div class="paradigm-panel paradigm-ours"><h3>Ours: Semantic Forcing</h3><svg class="paradigm-diagram" viewBox="0 0 540 140" role="img" aria-labelledby="ours-diagram-title"><title id="ours-diagram-title">Semantic Forcing: an LM planner produces visual semantics; each guides a parallel DiT renderer producing video chunks.</title><g class="paradigm-node plan"><rect x="10" y="20" width="124" height="36" rx="11"/><text x="72.0" y="44" text-anchor="middle">LM Planner</text></g><path class="paradigm-edge" d="M134 38 H156"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M136 35 L139 38 L136 41"/></g><g class="paradigm-token semantic"><circle cx="172" cy="38" r="16"/><text x="172" y="44" text-anchor="middle">S<tspan dy="3" font-size="10">1</tspan></text></g><path class="paradigm-edge" d="M188 38 H210"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M190 35 L193 38 L190 41"/></g><path class="paradigm-edge" d="M172 54 V80"/><g class="paradigm-flow-arrow paradigm-flow-vertical" style="--flow-x:0px;--flow-y:16px"><path d="M169 56 L172 59 L175 56"/></g><g class="paradigm-node render"><rect x="110" y="80" width="124" height="36" rx="11"/><text x="172.0" y="104" text-anchor="middle">DiT Renderer</text></g><path class="paradigm-edge" d="M234 98 H256"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M236 95 L239 98 L236 101"/></g><g class="paradigm-token video"><circle cx="272" cy="98" r="16"/><text x="272" y="104" text-anchor="middle">V<tspan dy="3" font-size="10">1</tspan></text></g><path class="paradigm-edge" d="M288 98 H310"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M290 95 L293 98 L290 101"/></g><g class="paradigm-node plan"><rect x="210" y="20" width="124" height="36" rx="11"/><text x="272.0" y="44" text-anchor="middle">LM Planner</text></g><path class="paradigm-edge" d="M334 38 H356"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M336 35 L339 38 L336 41"/></g><g class="paradigm-token semantic"><circle cx="372" cy="38" r="16"/><text x="372" y="44" text-anchor="middle">S<tspan dy="3" font-size="10">2</tspan></text></g><path class="paradigm-edge" d="M388 38 H410"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M390 35 L393 38 L390 41"/></g><path class="paradigm-edge" d="M372 54 V80"/><g class="paradigm-flow-arrow paradigm-flow-vertical" style="--flow-x:0px;--flow-y:16px"><path d="M369 56 L372 59 L375 56"/></g><g class="paradigm-node render"><rect x="310" y="80" width="124" height="36" rx="11"/><text x="372.0" y="104" text-anchor="middle">DiT Renderer</text></g><path class="paradigm-edge" d="M434 98 H456"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M436 95 L439 98 L436 101"/></g><g class="paradigm-token video"><circle cx="472" cy="98" r="16"/><text x="472" y="104" text-anchor="middle">V<tspan dy="3" font-size="10">2</tspan></text></g><path class="paradigm-edge" d="M488 98 H510"/><g class="paradigm-flow-arrow" style="--flow-x:12px;--flow-y:0px"><path d="M490 95 L493 98 L490 101"/></g><text class="paradigm-ellipsis" x="416" y="44">…</text><text class="paradigm-ellipsis" x="516" y="104">…</text></svg></div>
+</div>
+<div class="paradigm-legend"><span><i class="legend-semantic">S</i> Visual semantics</span><span><i class="legend-video">V</i> Video chunk</span></div>
+</div>
+</div>
+<div class="motivation-slots">
+<article id="cross-event-demo" class="cross-event-demo" aria-label="Cross-event transition comparison"></article>
+<article id="within-event-demo" class="motivation-demo" aria-label="Within-event progression comparison"></article>
+</div>
+</div>
+</section>
+<section id="interactive"><div class="section-heading"><div><h2>Interactive Long Video Showcases</h2></div></div><div id="showcase-player"></div></section>
+
+<section id="compare"><div class="section-heading"><div><h2>Qualitative Comparisons</h2></div></div><div id="comparison-cases"></div></section>
+
+
+<section id="open-ended" aria-labelledby="open-ended-title">
+<div class="section-heading"><div><h2 id="open-ended-title">Variable-Duration Comparisons</h2></div></div>
+<p class="section-intro">Side-by-side comparisons under open-ended, variable-duration interaction,<br>where new instructions arrive at arbitrary timestamps without preset event durations.</p>
+<div id="open-ended-cases"></div>
+</section>
+
+<section id="rerendering" aria-labelledby="rerendering-title">
+<div class="section-heading"><div><h2 id="rerendering-title">Broader Application: Narrative-Preserving Video Re-Rendering</h2></div></div>
+<p class="section-intro">Reuse the same planned visual semantics to customize appearance while preserving narrative progression.</p>
+<div id="rerendering-preview"></div>
+</section>
+
+<section id="method">
+<div class="section-heading"><div><h2>Method Overview</h2></div></div>
+<p class="section-intro">Semantic Forcing couples an autoregressive LM planner for context-aware CoT and semantic planning<br>with a causal DiT renderer equipped with semantic-guided memory retrieval.</p>
+<figure class="paper-figure"><img src="assets/07_method/pipeline.png" alt="Semantic Forcing framework: an autoregressive LM planner generates CoT and visual semantic tokens, guiding a streaming DiT renderer with semantic-guided memory retrieval." loading="lazy"></figure>
+
+</section>
+<!-- Citation section reserved for the final BibTeX entry after arXiv publication.
+<section id="citation" aria-labelledby="citation-title">
+<div class="section-heading"><h2 id="citation-title">BibTeX</h2></div>
+<pre class="citation-code"><code></code></pre>
+</section>
+-->
+<footer>Semantic Forcing · Streaming Interactive Video Generation</footer>
+</main>
+</body></html>
